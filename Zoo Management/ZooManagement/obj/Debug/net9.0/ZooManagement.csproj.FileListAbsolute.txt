@@ -1,0 +1,14 @@
+C:\Users\Farhan Shahriar\Desktop\Zoo Management\ZooManagement\bin\Debug\net9.0\ZooManagement.exe
+C:\Users\Farhan Shahriar\Desktop\Zoo Management\ZooManagement\bin\Debug\net9.0\ZooManagement.deps.json
+C:\Users\Farhan Shahriar\Desktop\Zoo Management\ZooManagement\bin\Debug\net9.0\ZooManagement.runtimeconfig.json
+C:\Users\Farhan Shahriar\Desktop\Zoo Management\ZooManagement\bin\Debug\net9.0\ZooManagement.dll
+C:\Users\Farhan Shahriar\Desktop\Zoo Management\ZooManagement\bin\Debug\net9.0\ZooManagement.pdb
+C:\Users\Farhan Shahriar\Desktop\Zoo Management\ZooManagement\obj\Debug\net9.0\ZooManagement.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Farhan Shahriar\Desktop\Zoo Management\ZooManagement\obj\Debug\net9.0\ZooManagement.AssemblyInfoInputs.cache
+C:\Users\Farhan Shahriar\Desktop\Zoo Management\ZooManagement\obj\Debug\net9.0\ZooManagement.AssemblyInfo.cs
+C:\Users\Farhan Shahriar\Desktop\Zoo Management\ZooManagement\obj\Debug\net9.0\ZooManagement.csproj.CoreCompileInputs.cache
+C:\Users\Farhan Shahriar\Desktop\Zoo Management\ZooManagement\obj\Debug\net9.0\ZooManagement.dll
+C:\Users\Farhan Shahriar\Desktop\Zoo Management\ZooManagement\obj\Debug\net9.0\refint\ZooManagement.dll
+C:\Users\Farhan Shahriar\Desktop\Zoo Management\ZooManagement\obj\Debug\net9.0\ZooManagement.pdb
+C:\Users\Farhan Shahriar\Desktop\Zoo Management\ZooManagement\obj\Debug\net9.0\ZooManagement.genruntimeconfig.cache
+C:\Users\Farhan Shahriar\Desktop\Zoo Management\ZooManagement\obj\Debug\net9.0\ref\ZooManagement.dll
